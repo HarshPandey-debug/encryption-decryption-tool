@@ -60,12 +60,24 @@ Open the frontend at `http://localhost:3000`.
 - `POST /encrypt` - accepts `{ text }` and returns `{ encryptedText }`
 - `POST /decrypt` - accepts `{ text }` and returns `{ decryptedText }`
 
+## GitHub repository
+
+This project is published at:
+
+https://github.com/HarshPandey-debug/encryption-decryption-tool
+
+## Deployment notes
+
+- Frontend: run `npm install` and `npm start` in `frontend/`.
+- Backend: run `npm install` and `npm start` in `backend/`.
+- For production, consider using a hosted Node/Express service and building the React app with `npm run build`.
+
 ## GitHub upload
 
 1. Initialize git if needed: `git init`
 2. Add files: `git add .`
 3. Commit: `git commit -m "Initial commit"
-4. Add GitHub remote: `git remote add origin <GITHUB_REPO_URL>`
+4. Add GitHub remote: `git remote add origin https://github.com/HarshPandey-debug/encryption-decryption-tool.git`
 5. Push: `git push -u origin main`
 
 ## Notes
