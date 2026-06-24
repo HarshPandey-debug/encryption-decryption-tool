@@ -1,0 +1,177 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f4f4f9; /* Light gray background */
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+  padding: 20px;
+}
+
+/* Home Page Styles */
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #42a5f5, #66bb6a); /* Gradient background */
+  color: white;
+  padding: 20px;
+}
+
+.home h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add depth to text */
+}
+
+.home p {
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 10px 0 20px;
+  line-height: 1.8;
+}
+
+.home button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: linear-gradient(135deg, #42a5f5, #4CAF50); /* Gradient buttons */
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin: 0; /* Removed unnecessary margin */
+}
+
+.home button:hover {
+  background: linear-gradient(135deg, #4CAF50, #388e3c);
+  transform: translateY(-3px);
+}
+
+.home button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Encrypt Tool Page */
+.encrypt-tool {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #ffffff; /* Clean white background */
+  padding: 30px;
+}
+
+.encrypt-tool h2 {
+  font-size: 2.8rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.encrypt-tool textarea {
+  width: 100%;
+  max-width: 600px;
+  height: 150px;
+  padding: 15px;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  resize: none;
+}
+
+.encrypt-tool textarea:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 10px rgba(66, 165, 245, 0.5);
+}
+
+/* Buttons */
+.encrypt-tool button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: linear-gradient(135deg, #4CAF50, #42a5f5);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin: 10px; /* Margin retained for encryption tool buttons */
+}
+
+.encrypt-tool button:hover {
+  background: linear-gradient(135deg, #388e3c, #1e88e5);
+  transform: translateY(-3px);
+}
+
+.encrypt-tool button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Result Box Styling */
+.encrypt-tool .result {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.encrypt-tool .result h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.encrypt-tool .result textarea {
+  width: 100%;
+  max-width: 600px;
+  height: 120px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  resize: none;
+}
+
+.encrypt-tool .result textarea:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 10px rgba(66, 165, 245, 0.5);
+}
+
+/* File Button Section */
+.file-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px; /* Space between buttons */
+}
+
+.file-buttons button {
+  margin-right: 10px;
+}
+
+.file-buttons button:last-child {
+  margin-right: 0;
+}
